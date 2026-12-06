@@ -30,24 +30,24 @@
     <folio-s3-client.version>3.1.0-SNAPSHOT</folio-s3-client.version>
     <data-import-processing-core.version>6.0.0-SNAPSHOT</data-import-processing-core.version>
     <mod-record-specifications-dto.version>3.1.0-SNAPSHOT</mod-record-specifications-dto.version>
-    <aws-sdk-java.version>2.59.5</aws-sdk-java.version>
+    <aws-sdk-java.version>2.59.16</aws-sdk-java.version>
     <mapstruct.version>1.6.3</mapstruct.version>
     <lombok.mapstruct-binding.version>0.2.0</lombok.mapstruct-binding.version>
     <marc4j.version>2.9.8</marc4j.version>
-    <awaitility.version>4.3.0</awaitility.version>
+    <awaitility.version>4.4.0</awaitility.version>
 
     <folio-module-descriptor-validator.version>1.0.1</folio-module-descriptor-validator.version>
     <!-- Pinned to 7.23.0: 7.24.0 generates duplicate @JsonInclude on array fields (NON_EMPTY + NON_NULL),
          causing "not a repeatable annotation" compile errors. Bump once the opt-out config option
          generateJsonIncludeAnnotations from https://github.com/OpenAPITools/openapi-generator/pull/24428
          is released (merged but not yet in a release). -->
-    <maven-openapi-generator-plugin.version>7.27.0</maven-openapi-generator-plugin.version>
+    <maven-openapi-generator-plugin.version>7.28.0</maven-openapi-generator-plugin.version>
     <maven-copy-rename-plugin.version>1.0.1</maven-copy-rename-plugin.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <folio-java-checkstyle.version>1.2.0</folio-java-checkstyle.version>
     <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
-    <checkstyle.version>14.4.0</checkstyle.version>
-    <build-helper-maven-plugin.version>3.8.0</build-helper-maven-plugin.version>
+    <checkstyle.version>14.5.0</checkstyle.version>
+    <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
     <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
     <maven-release-plugin.version>3.3.1</maven-release-plugin.version>
   </properties>
